@@ -13,5 +13,16 @@ the notes of the version's GitHub Release.
 ### Added
 
 - First version of the DAB Pumps integration, created from the Gladys JavaScript template.
+- DAB Live / DConnect cloud client (e-mail and password), one device per pump with state, pressure, flow, power, alarm, alarm message and online features.
+- Scene triggers `pump_alarm` and `pump_connection`, scene action `refresh_pumps`, dashboard widget `pumps_status`, and a "Test the connection" button.
+- Manifest texts, messages and documentation in English, French, German and Spanish; real catalog descriptions.
+
+### Changed
+
+- `@gladysassistant/integration-sdk` is on its latest version (0.16.1).
+
+### Removed
+
+- The template demo code (weather station, light, plug, switch, motion sensor, camera) with its tests and manifest entries.
 
 [Unreleased]: https://github.com/gboulvin/gladys-dab-pumps/commits/main
